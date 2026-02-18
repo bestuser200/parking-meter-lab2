@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1771430432217" clover="3.2.0">
+  <project timestamp="1771430432218" name="All files">
+    <metrics statements="14" coveredstatements="14" conditionals="11" coveredconditionals="11" methods="1" coveredmethods="1" elements="26" coveredelements="26" complexity="0" loc="14" ncloc="14" packages="1" files="1" classes="1"/>
+    <file name="parkingMeter.js" path="D:\атбп\2\parkingMeter.js">
+      <metrics statements="14" coveredstatements="14" conditionals="11" coveredconditionals="11" methods="1" coveredmethods="1"/>
+      <line num="8" count="7" type="cond" truecount="2" falsecount="0"/>
+      <line num="9" count="1" type="stmt"/>
+      <line num="13" count="6" type="stmt"/>
+      <line num="16" count="5" type="cond" truecount="4" falsecount="0"/>
+      <line num="17" count="1" type="stmt"/>
+      <line num="20" count="4" type="stmt"/>
+      <line num="23" count="4" type="cond" truecount="2" falsecount="0"/>
+      <line num="24" count="1" type="stmt"/>
+      <line num="28" count="3" type="stmt"/>
+      <line num="31" count="3" type="cond" truecount="2" falsecount="0"/>
+      <line num="32" count="1" type="stmt"/>
+      <line num="36" count="2" type="stmt"/>
+      <line num="37" count="2" type="stmt"/>
+      <line num="40" count="1" type="stmt"/>
+    </file>
+  </project>
+</coverage>
